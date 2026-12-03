@@ -225,71 +225,8 @@ details.set summary{cursor:pointer;font-size:.85rem;font-weight:600}
 //  číslo menu: pořadové číslo jídla na zdrojové stránce (pro objednávání); 0 = bez čísla
 //  vnitřnosti (11. pole): 1 = játra, srdce, ledvinky, žaludky, dršťky, jazyk, mozeček, plíčky, brzlík, jitrnice, jelito, prejt, tlačenka; 0 = ne (oháňka a morek nejsou vnitřnosti)
 // AKT: kdy byla data stažena a zkontrolována, ISO čas s pražským posunem, např. "2026-11-04T07:22:00+01:00"
-var AKT="2026-12-02T07:23:28+01:00";
+var AKT="2026-12-03T07:23:04+01:00";
 var DNY=[
-{datum:"2026-12-02", den:"středa 2. 12. 2026", R:[
-["Prostě Restaurace", "Vavrečkova 7074, Zlín", "https://www.menicka.cz/8250-proste-restaurace.html", "Vařené hovězí: brambory s máslem sněz jen napůl, karotky si nech celou porci.",[
- ["Rajská s těstovinami / malý salátek (0,3 l)","35 Kč",220,5,32,7,"s","z",0,0,0],
- ["Rajčatový salát s cibulkou","45 Kč",70,2,9,3,"p","z",0,0,0],
- ["Tip šéfa: dušená hovězí roštěná se sázeným vejcem a anglickou slaninou, basmati rýže, rajčatový salát s cibulkou (150 g)","279 Kč",950,55,80,42,"","h",0,0,0],
- ["Kuřecí špíz s cibulí a paprikou, opékané brambory, dip ze sušených rajčat (150 g)","169 Kč",750,48,60,32,"","k",0,1,0],
- ["Hovězí vařené, dušená karotka, vařené brambory s máslem (150 g)","179 Kč",650,45,55,25,"b","h",0,2,0],
- ["Pikantní fazole s rajčaty, cibulí a kukuřicí, opečená klobása, chléb, nakládaný okurek (300 g)","165 Kč",1000,40,95,50,"","v",0,3,0]]],
-["Pilsner Urquell Original Restaurant", "Vavrečkova 7074, Zlín", "https://www.menicka.cz/2992-pilsner-urquell-original-restaurant.html", "Kuřecí kari: rýži sněz jen napůl, zeleniny si nech celou porci.",[
- ["Fazolová s klobáskou","v menu",280,13,28,13,"s","v",0,0,0],
- ["Okurkový salát","39 Kč",60,1,8,2,"p","z",0,0,0],
- ["Kuřecí na kari s čerstvou zeleninou, kokosovým mlékem a jasmínovou rýží (150 g)","179 Kč",800,42,85,30,"b","k",0,1,0],
- ["Hovězí guláš s houskovým knedlíkem, červenou cibulkou a chilli (150 g)","205 Kč",850,40,85,35,"","h",0,2,0],
- ["Smažená treska v bylinkové strouhance s bramborovou kaší (150 g)","189 Kč",850,35,70,45,"","r",1,3,0],
- ["Vepřová panenka s pepřovou omáčkou a hranolky (150 g)","199 Kč",900,45,65,50,"","v",2,4,0],
- ["Italské řepové risotto s kozím sýrem a ořechy (300 g)","189 Kč",750,20,85,35,"","z",0,5,0],
- ["Kuřecí stehno na paprice s těstovinami (220 g)","175 Kč",850,45,85,32,"","k",0,6,0],
- ["Konfitované husí stehno s červeným zelím a karlovarským knedlíkem (350 g)","399 Kč",1300,60,90,75,"","k",0,7,0]]],
-["Restaurace Flip (Bernard Pub)", "Gahurova 5265, Zlín", "https://www.menicka.cz/24-restaurace-flip-bernard-pub.html", "Salát s grilovanou panenkou: dressing si dej zvlášť a pitu sněz jen napůl.",[
- ["Rajská s rýží","v menu",230,5,40,5,"s","z",0,0,0],
- ["Smažený kuřecí řízek v panko strouhance, bramborový salát s majonézou","159 Kč",1050,40,80,60,"","k",1,1,0],
- ["Srbské rizoto z vepřového masa sypané sýrem, okurek","159 Kč",800,38,95,28,"","v",0,2,0],
- ["Míchaný zeleninový salát s vepřovou panenkou na grilu, dressing, mozzarella, pita chléb","159 Kč",650,42,45,32,"b","v",0,3,0],
- ["Špíz z vepřové panenky s cibulí a paprikou a slaninou, jasmínová rýže (hranolky)","199 Kč",850,48,75,35,"","v",0,4,0]]],
-["Budvarka Zlín", "náměstí Práce 2523, Zlín", "https://www.menicka.cz/5881-budvarka-zlin.html", "Kuřecí nudličky na kari: rýži sněz jen napůl a přidej misku salátu.",[
- ["Drůbeží vývar se zeleninou a nudlemi","35 Kč",160,12,13,6,"s","k",0,0,0],
- ["Miska salátu dle denní nabídky (k menu)","35 Kč",80,2,8,4,"p","z",0,0,0],
- ["Hovězí guláš, houskový knedlík (150 g)","193 Kč",850,40,85,35,"","h",0,1,0],
- ["Vepřový vrabec, špenát, bramborový knedlík (150 g)","182 Kč",950,40,95,45,"","v",0,2,0],
- ["Kuřecí nudličky na kari, rýže (150 g)","175 Kč",700,40,80,22,"b","k",0,3,0],
- ["Plněné ovocné knedlíky, tvaroh, máslo (150 g)","159 Kč",850,22,140,22,"","d",0,4,0],
- ["Kuřecí Ondráš, zelný salátek (150 g)","183 Kč",850,42,50,52,"","k",1,5,0],
- ["Plněná přírodní vepřová kapsa slaninou a sýrem, hranolky, tatarka (150 g)","186 Kč",1150,55,75,70,"","v",2,6,0],
- ["Smažený květák, vařený brambor, tatarka (120 g)","171 Kč",800,15,75,48,"","z",1,7,0]]],
-["U Ševce", "Kvítková 4323, Zlín", "https://www.menicka.cz/5492-u-sevce.html", "Steak z tuňáka: grenaille sněz jen napůl.",[
- ["Slepičí vývar se zeleninou a nudlemi","v menu",150,12,14,5,"s","k",0,0,0],
- ["Halušky se zelím, uzeným masem a osmaženou cibulkou","139 Kč",950,30,110,42,"","v",2,1,0],
- ["Kuřecí kapsa plněná žampiony a sýrem, rýže","139 Kč",750,50,70,28,"","k",0,2,0],
- ["Quesadilla Santa Maria se čtyřmi druhy sýrů a bazalkovým pestem, česnekový dip, chipsy","149 Kč",1100,40,90,65,"","z",2,3,0],
- ["Křupavé kuřecí stripsy obalené v Corn flakes, bramborová kaše","149 Kč",850,38,80,40,"","k",1,4,0],
- ["Steak z tuňáka na grilu v bylinkové marinádě, pečené grenaille na hrubozrnné soli","159 Kč",650,45,45,28,"b","r",0,5,0],
- ["Cheesy burger s křupavou slaninou, sázeným vejcem a bramboráčkem, hranolky","159 Kč",1300,55,95,75,"","h",2,6,0]]],
-["Radegastovna Rex", "Okružní 4701, Zlín", "https://www.menicka.cz/3538-radegastovna-rex.html", "Kuřecí prso s mozzarellou: bluecheese dip vynech a americké brambory sněz jen napůl.",[
- ["Česnečka s chlebovými krutony","v menu",220,8,20,12,"s","z",0,0,0],
- ["Kuřecí prso zapečené s karamelizovanou cibulí a mozzarellou, americké brambory, bluecheese dip","179 Kč",900,52,65,45,"b","k",0,1,0],
- ["Wrap s grilovaným halloumi sýrem, nakládanou cibulí, cherry rajčaty, olivami, salátem, pikantním dresingem, hranolky","179 Kč",1100,35,110,58,"","z",2,2,0],
- ["Kuřecí cordon bleu se šťouchanými brambory, remuláda","209 Kč",1100,50,70,65,"","k",1,3,0],
- ["Vařené hovězí maso s koprovou omáčkou a vejcem, domácí houskový knedlík","209 Kč",950,48,95,38,"","h",0,4,0]]],
-["U Barcuchů (jídelna)", "Mokrá 5215, Zlín", "https://www.menicka.cz/3027-u-barcuchu.html", "Kuře na paprice: těstoviny sněz jen napůl. Z polévek je lehčí hovězí vývar.",[
- ["Hovězí vývar s masem, zeleninou a nudlemi","30 Kč",150,12,12,4,"s","h",0,0,0],
- ["Kulajda","30 Kč",250,8,20,15,"s","z",0,0,0],
- ["Smažený květák, vařené brambory, domácí tatarka","129 Kč",800,15,75,48,"","z",1,1,0],
- ["Kuře na paprice (prsa), těstoviny kolínka","125 Kč",750,48,85,22,"b","k",0,2,0],
- ["Segedínský vepřový guláš, houskové knedlíky","119 Kč",900,35,85,45,"","v",0,3,0],
- ["Domácí sekaná pečeně, bramborová kaše, kyselý okurek","119 Kč",850,35,55,48,"","v",0,4,0],
- ["Vepřové výpečky, dušené bílé zelí, houskový knedlík","119 Kč",1050,38,100,55,"","v",0,5,0],
- ["Tradiční bavorské vdolečky (1 ks)","24 Kč",250,5,35,10,"","d",0,6,0],
- ["Minutka: kuřecí řízek „Ondráš“ v bramboráku","170 Kč",1100,45,75,68,"","k",1,8,0],
- ["Minutka: vepřová játra na roštu, americké brambory, tatarka","170 Kč",800,42,55,45,"","v",0,9,1],
- ["Minutka: smažená tilápie, bramborový salát s majonézou","175 Kč",950,35,65,60,"","r",1,10,0],
- ["Minutka: smažený sýr se šunkou, hranolky, tatarka","175 Kč",1150,45,85,70,"","v",1,11,0],
- ["Minutka: smažený hermelín, hranolky, tatarka","175 Kč",1150,40,85,72,"","z",1,12,0],
- ["Minutka: knedlíky s vejci a špekem","140 Kč",950,30,100,48,"","v",0,13,0]]]]},
 {datum:"2026-12-03", den:"čtvrtek 3. 12. 2026", R:[
 ["Prostě Restaurace", "Vavrečkova 7074, Zlín", "https://www.menicka.cz/8250-proste-restaurace.html", "Kuřecí nudličky: smažené bramboráčky vyměň za vařené brambory nebo salát.",[
  ["Kulajda / malý salátek (0,3 l)","35 Kč",250,8,20,15,"s","z",0,0,0],
@@ -340,7 +277,69 @@ var DNY=[
  ["Minutka: smažená tilápie, bramborový salát s majonézou","175 Kč",950,35,65,60,"","r",1,8,0],
  ["Minutka: smažený sýr se šunkou, hranolky, tatarka","175 Kč",1150,45,85,70,"","v",1,9,0],
  ["Minutka: smažený hermelín, hranolky, tatarka","175 Kč",1150,40,85,72,"","z",1,10,0],
- ["Minutka: knedlíky s vejci a špekem","140 Kč",950,30,100,48,"","v",0,11,0]]]]}
+ ["Minutka: knedlíky s vejci a špekem","140 Kč",950,30,100,48,"","v",0,11,0]]]]},
+{datum:"2026-12-04", den:"pátek 4. 12. 2026", R:[
+["Prostě Restaurace", "Vavrečkova 7074, Zlín", "https://www.menicka.cz/8250-proste-restaurace.html", "Kuřecí prsa s chorizem: tzatziki si dej jen část a pečené brambory sněz jen napůl.",[
+ ["Frankfurtská s bramborem / malý salátek (0,3 l)","35 Kč",260,11,22,14,"s","v",0,0,0],
+ ["Rajčatový salát s cibulkou","45 Kč",70,2,9,3,"p","z",0,0,0],
+ ["Tip šéfa: dušená hovězí roštěná se sázeným vejcem a anglickou slaninou, basmati rýže, rajčatový salát s cibulkou (150 g)","279 Kč",950,55,80,42,"","h",0,0,0],
+ ["Kuřecí prsa s chorizem a sýrem, pečené brambory s kořenovou zeleninou, tzatziki omáčka (150 g)","169 Kč",800,55,55,38,"b","k",0,1,0],
+ ["Pečený vepřový vrabec, dušené kysané bílé zelí, bramborové knedlíky (150 g)","169 Kč",1000,38,100,48,"","v",0,2,0],
+ ["Těstoviny s pečeným lososem ve smetanové omáčce, salátek (300 g)","175 Kč",900,38,90,42,"","r",0,3,0]]],
+["Pilsner Urquell Original Restaurant", "Vavrečkova 7074, Zlín", "https://www.menicka.cz/2992-pilsner-urquell-original-restaurant.html", "Kuřecí kari: rýži sněz jen napůl, zeleniny si nech celou porci.",[
+ ["Kulajda","v menu",250,8,20,15,"s","z",0,0,0],
+ ["Okurkový salát","39 Kč",60,1,8,2,"p","z",0,0,0],
+ ["Kuřecí na kari s čerstvou zeleninou, kokosovým mlékem a jasmínovou rýží (150 g)","179 Kč",800,42,85,30,"b","k",0,1,0],
+ ["Hovězí guláš s houskovým knedlíkem, červenou cibulkou a chilli (150 g)","205 Kč",850,40,85,35,"","h",0,2,0],
+ ["Smažená treska v bylinkové strouhance s bramborovou kaší (150 g)","189 Kč",850,35,70,45,"","r",1,3,0],
+ ["Smažený sýr s vařeným bramborem a tatarskou omáčkou (150 g)","179 Kč",1050,40,75,65,"","z",1,4,0],
+ ["Špecle s houbami, smetanou, vepřovou panenkou a sýrem Gran Moravia (300 g)","179 Kč",1000,42,100,48,"","v",0,5,0],
+ ["Masové kuličky s rajskou omáčkou a těstovinami (150 g)","169 Kč",900,38,100,35,"","v",0,6,0],
+ ["Konfitované husí stehno s červeným zelím a karlovarským knedlíkem (350 g)","399 Kč",1300,60,90,75,"","k",0,7,0]]],
+["Restaurace Flip (Bernard Pub)", "Gahurova 5265, Zlín", "https://www.menicka.cz/24-restaurace-flip-bernard-pub.html", "Kuřecí Stroganov: rýži sněz jen napůl.",[
+ ["Cibulová se sýrovým toustem","v menu",300,12,30,15,"s","z",0,0,0],
+ ["Kuřecí směs „Stroganov“, jasmínová rýže","159 Kč",800,42,85,30,"b","k",0,1,0],
+ ["Vepřové Kung-Pao z panenky, hranolky","159 Kč",900,42,85,42,"","v",2,2,0],
+ ["Smažený gothajský salám se sýrem, vařený brambor, tatarská omáčka","159 Kč",1100,35,70,75,"","v",1,3,0],
+ ["Špíz z vepřové panenky s cibulí a paprikou a slaninou, jasmínová rýže (hranolky)","199 Kč",850,48,75,35,"","v",0,4,0]]],
+["Budvarka Zlín", "náměstí Práce 2523, Zlín", "https://www.menicka.cz/5881-budvarka-zlin.html", "Kuřecí nudličky na kari: rýži sněz jen napůl a přidej misku salátu.",[
+ ["Kulajda","35 Kč",250,8,20,15,"s","z",0,0,0],
+ ["Miska salátu dle denní nabídky (k menu)","35 Kč",80,2,8,4,"p","z",0,0,0],
+ ["Hovězí guláš, houskový knedlík (150 g)","193 Kč",850,40,85,35,"","h",0,1,0],
+ ["Vepřový vrabec, špenát, bramborový knedlík (150 g)","182 Kč",950,40,95,45,"","v",0,2,0],
+ ["Kuřecí nudličky na kari, rýže (150 g)","175 Kč",700,40,80,22,"b","k",0,3,0],
+ ["Plněné ovocné knedlíky, tvaroh, máslo (150 g)","159 Kč",850,22,140,22,"","d",0,4,0],
+ ["Kuřecí Ondráš, zelný salátek (150 g)","183 Kč",850,42,50,52,"","k",1,5,0],
+ ["Plněná přírodní vepřová kapsa slaninou a sýrem, hranolky, tatarka (150 g)","186 Kč",1150,55,75,70,"","v",2,6,0],
+ ["Smažený květák, vařený brambor, tatarka (120 g)","171 Kč",800,15,75,48,"","z",1,7,0]]],
+["U Ševce", "Kvítková 4323, Zlín", "https://www.menicka.cz/5492-u-sevce.html", "Kuřecí roláda: šťouchané brambory sněz jen napůl.",[
+ ["Valašská kyselice","v menu",250,10,22,13,"s","z",0,0,0],
+ ["Špagety Bolognese sypané strouhaným sýrem","139 Kč",850,38,100,30,"","h",0,1,0],
+ ["Pečené kuřecí stehýnko na smetaně, houskový knedlík","139 Kč",1000,45,95,48,"","k",0,2,0],
+ ["Kuřecí roláda plněná sušenými rajčaty, šťouchané brambory s pažitkou","149 Kč",700,48,55,28,"b","k",0,3,0],
+ ["Medailonky z vepřové panenky zapečené hermelínem s brusinkami, pečené grenaille","149 Kč",850,50,60,42,"","v",0,4,0],
+ ["Burger s trhaným hovězím masem, salátem coleslaw a karamelizovanou cibulkou, americké brambory","159 Kč",1200,50,100,65,"","h",0,5,0],
+ ["Kuřecí Cordon bleu, hranolky, tatarská omáčka","159 Kč",1200,50,85,70,"","k",1,6,0]]],
+["Radegastovna Rex", "Okružní 4701, Zlín", "https://www.menicka.cz/3538-radegastovna-rex.html", "Kuřecí roláda: rýži sněz jen napůl.",[
+ ["Bramboračka s hříbky","v menu",200,5,28,7,"s","z",0,0,0],
+ ["Pečené vepřové koleno na černém pivu s bramborovou kaší s tymiánem","179 Kč",1300,65,60,85,"","v",0,1,0],
+ ["Kuřecí roláda plněná masovou fáší s bylinkami, jasmínová rýže","179 Kč",800,48,80,30,"b","k",0,2,0],
+ ["Kuřecí cordon bleu se šťouchanými brambory, remuláda","209 Kč",1100,50,70,65,"","k",1,3,0],
+ ["Vařené hovězí maso s koprovou omáčkou a vejcem, domácí houskový knedlík","209 Kč",950,48,95,38,"","h",0,4,0]]],
+["U Barcuchů (jídelna)", "Mokrá 5215, Zlín", "https://www.menicka.cz/3027-u-barcuchu.html", "Sečuánské nudličky: rýži sněz jen napůl. Z polévek je lehčí hovězí vývar.",[
+ ["Dršťková","30 Kč",220,14,15,12,"s","h",0,0,1],
+ ["Hovězí vývar s masem, zeleninou a nudlemi","30 Kč",150,12,12,4,"s","h",0,0,0],
+ ["Smažený kuřecí švýcarský řízek, bramborová kaše","125 Kč",1050,45,75,60,"","k",1,1,0],
+ ["Sečuánské kuřecí nudličky (pekingské zelí, mrkev, pórek, cibule), jasmínová rýže","125 Kč",700,42,80,20,"b","k",0,2,0],
+ ["Vepřová pečená plec na smetaně, houskové knedlíky","119 Kč",1000,40,95,50,"","v",0,3,0],
+ ["Vepřové výpečky, dušené bílé zelí, houskový knedlík","119 Kč",1050,38,100,55,"","v",0,4,0],
+ ["Jablečný rýžový nákyp se skořicí","119 Kč",750,18,120,20,"","d",0,5,0],
+ ["Minutka: kuřecí řízek „Ondráš“ v bramboráku","170 Kč",1100,45,75,68,"","k",1,7,0],
+ ["Minutka: vepřová játra na roštu, americké brambory, tatarka","170 Kč",800,42,55,45,"","v",0,8,1],
+ ["Minutka: smažená tilápie, bramborový salát s majonézou","175 Kč",950,35,65,60,"","r",1,9,0],
+ ["Minutka: smažený sýr se šunkou, hranolky, tatarka","175 Kč",1150,45,85,70,"","v",1,10,0],
+ ["Minutka: smažený hermelín, hranolky, tatarka","175 Kč",1150,40,85,72,"","z",1,11,0],
+ ["Minutka: knedlíky s vejci a špekem","140 Kč",950,30,100,48,"","v",0,12,0]]]]}
 ];
 
 // ===== DATA:END =====
